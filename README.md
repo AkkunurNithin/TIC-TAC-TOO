@@ -16,7 +16,7 @@ A modern and interactive Tic Tac Toe game built using **HTML, CSS, and JavaScrip
 Add your deployed link here:
 
 ```text
-https://your-demo-link.com
+tic-tac-toonithinsunny.netlify.app
 ```
 
 ---
@@ -134,7 +134,6 @@ Through this project, I gained hands-on experience in:
 ##  Author
 
 **Nithin Akkunur**
-Demo : tic-tac-toonithinsunny.netlify.app
 
 GitHub: https://github.com/AkkunurNithin
 
